@@ -1,1 +1,0 @@
-I recently drew something and it won't open in my paint.  I tried opening gimp up and it imports it without a problem.  That being said I still have more work to do in paint.  I'm running windows 8.1 and my paint 2.0.  Any suggestions?
