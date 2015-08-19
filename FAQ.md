@@ -1,7 +1,3 @@
-*Part of the MyPaint [[FAQ]].*
-
-******
-
 ## MyPaint FAQ List
 
 This page is a list of Frequently Asked Questions about MyPaint,
