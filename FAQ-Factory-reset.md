@@ -4,21 +4,32 @@
 
 ### How do I reset all settings to the installation defaults?
 
-This can be done easily by removing MyPaint's settings.
-Either delete the entire settings folder
-(this will also remove any custom brushes etc.),
-or just the relevant file found in the settings folder
-(windowpos.conf or settings.conf or brushes/order\*.conf for instance).
+MyPaint stores its settings in simple files in a settings folder,
+which resides in either your home directory or your user profile area.
 
-On GNU/Linux this folder is called ".mypaint" in older versions of
-MyPaint and is found in your home directory (\~). Please note that on
-such systems folders that start with "." are hidden. In newer versions
-of MyPaint - currently just development ones - look in
-"\~/.config/mypaint" for configuration files and
-"\~/.local/share/mypaint" for data files like brushes and backgrounds.
+You can reset MyPaint to its initial state by removing some or all of these files.
 
-On Windows it should be
-either "C:\\Documents and Settings\\YOURUSERNAME\\.mypaint"
-or "C:\\Users\\YOURUSERNAME\\.mypaint"
-depending on your version of Windows.
+Either delete the entire settings folder or just the relevant file found in the settings folder.
+Deleting the entire folder may also remove any custom brushes, so be careful.
 
+#### Settings folders
+
+For Linux, there are a few of locations to look:
+
+* `$HOME/.config/mypaint` - main config area (newer MyPaint versions)
+* `$HOME/.local/share/mypaint` - data files such as brushes and backgrounds (newer MyPaint versions)
+* `$HOME/.mypaint` - older MyPaint versions shove everything in one folder
+
+On Windows, look in
+
+* `%LocalAppData%\mypaint` - newer versions of MyPaint and Windows
+* `C:\Documents and Settings\YOURUSERNAME\.mypaint` - older MyPaint revisions, and older Windows
+
+#### Settings files
+
+Some of the files in the settings folder:
+
+* `settings.json` contains all the main UI settings in newer versions of MyPaint.
+* `brushes/order\*.conf` stores your brush groups' order.
+* `settings.conf` stores settings for older versions of MyPaint.
+* `windowpos.conf` stores window position in ancient versions of MyPaint.
