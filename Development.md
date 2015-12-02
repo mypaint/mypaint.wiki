@@ -22,8 +22,7 @@ If you have any questions, don't hesitate to ask!
 
 * Twitter: [@MyPaintApp](https://twitter.com/MyPaintApp)
 * IRC: [#mypaint on irc.freenode.org](irc://irc.freenode.org/%23mypaint)
-* [Gna!mypaint-discuss](https://mail.gna.org/listinfo/mypaint-discuss/)
-* Forum: [forum.intilinux.com](http://forum.intilinux.com/#9)
+* Mailing list: [mypaint-discuss](https://mail.gna.org/listinfo/mypaint-discuss/)
 * Bug tracker: [Github issues for mypaint](https://github.com/mypaint/mypaint/issues)
 
 ## Getting contributions into MyPaint
