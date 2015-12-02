@@ -4,7 +4,7 @@ Some MyPaint internals are documented here, for a nice overview. **WARNING:** th
 
 -   Mostly written in Python with PyGObject (PyGI)
 -   Parts of the GUI are constructed in GLADE, other parts in the Python code
--   The brush engine itself is an independent LGPL library, written in C++
+-   The brush engine itself is an independent library, written in C
 -   Brush dabbing, area filling, and layer compositing code is written in C++, as a python extension module
 -   The C++ dialect is fairly standard, with some inline templating for code composition, and some use of STL
 -   Some of the C code (brushsettings) is generated with Python
