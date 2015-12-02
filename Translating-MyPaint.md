@@ -2,7 +2,7 @@ MyPaint is translated into 30 languages and scripts at the time of writing,
 excluding variant spellings of of English.
 
 * Get involved: [log in to WebLate, and start translating MyPaint][tr].
-* Go deeper: check out the [list of issued tagged “translation”][trissues].
+* Go deeper: check out the [list of issue labelled “translation”][trissues].
 
 If you have a little technical knowledge
 and good skills in a written language other then English,
