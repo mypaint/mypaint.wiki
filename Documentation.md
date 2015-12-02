@@ -13,7 +13,7 @@
 
 - [[Concepts]] - learn how MyPaint's brush engine actually works
 
-- [[Information for Developers|Development]] - want to contribute to the next release?
+- [[Help MyPaint improve and grow|Contributing]] - want to contribute to the next release?
 
 External
 --------
