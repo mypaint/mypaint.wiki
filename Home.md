@@ -1,7 +1,7 @@
 > :house:_Wiki home:_ This page is the entry point to MyPaint's wiki.  
 > :octocat:_Editing:_ Anyone with a [Github](https://github.com/) account can edit the pages here.
 
-## MyPaint wiki index
+## MyPaint wiki home
 
 MyPaint is a fast, free, and easy graphics app for digital painters. It lets you focus on the art you make instead of the program you make it with. You can work on your canvas without clutter, and show the interface only when you need it. MyPaint works best with a [graphics tablet](https://en.wikipedia.org/wiki/Graphics_tablet).
 
