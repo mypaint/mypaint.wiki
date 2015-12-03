@@ -1,4 +1,5 @@
-[[Wiki Home|Home]]  
-[[FAQ]]  
+[[Wiki Home]]  
 [[v1.2 User Manual]]  
-[[Brush Packages]]
+[[FAQ]]  
+[[Brush Packages]]  
+[[Contributing]]
