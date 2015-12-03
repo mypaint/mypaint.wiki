@@ -1,7 +1,5 @@
-### Quick Start
-
-* Get involved: report new bugs in the [Issue Tracker][tracker].
-* Go deeper: see [[Fixing Bugs]]
+> :rage: _Something gone wrong?_ Report new bugs in the [Issue Tracker][tracker]  
+> :rabbit: _Go deeper:_ see [[Fixing Bugs]]
 
 ### Before Reporting
 
