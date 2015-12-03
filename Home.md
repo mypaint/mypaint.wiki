@@ -10,8 +10,8 @@ MyPaint is a fast, free, and easy graphics app for digital painters. It lets you
 * [[Frequently Asked Questions|FAQ]]
 * [[Older Documentation|Documentation]]
 * **[Download MyPaint](http://mypaint.org/downloads/)** :arrow_down:
-* [[Get brush packages|Brush Packages]]
-* [[Help MyPaint improve and grow|Contributing]]
+* [[Download Brush Packages|Brush Packages]]
+* **[[Contributing: get involved in developing MyPaint|Contributing]]**
 
 ![](https://cloud.githubusercontent.com/assets/61299/11531743/f56d7cb8-98f6-11e5-97de-05d63461dadb.png) _Happy painting!_  
 This wiki is being migrated across from the old MediaWiki site: see [issue 242](https://github.com/mypaint/mypaint/issues/242) in the MyPaint issue tracker.
