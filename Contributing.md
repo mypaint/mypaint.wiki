@@ -3,6 +3,7 @@ There are lots of ways you can get involved in the project,
 at all levels of technical involvement.
 You can help by:
 
+* [[Testing new features|Building and Testing]]
 * [[Reporting bugs you find|Reporting Bugs]]
 * [[Triaging and reproducing issues other people have reported, and fixing bugs|Fixing Bugs]]
 * [[Programming]]
