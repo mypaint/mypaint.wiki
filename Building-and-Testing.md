@@ -13,7 +13,7 @@ or its equivalent on your platform.
 
 See the program’s [main README](https://github.com/mypaint/mypaint/blob/master/README.md)
 for hints about how you should do things on different platforms.
-The [Linux-specific README](https://github.com/mypaint/mypaint/blob/master/README_LINUX.md) is the most involved set of instructions, and covers the basic workflow properly. But here's the basic workflow outlined:
+The [Linux-specific README](https://github.com/mypaint/mypaint/blob/master/README_LINUX.md) is the most involved set of instructions, and covers this basic workflow properly. But here's the outline:
 
 1. **Install** the dependencies you need onto your computer.
    MyPaint relies on a lot of other programs and bits of code to work.
