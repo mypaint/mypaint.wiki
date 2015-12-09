@@ -1,11 +1,11 @@
-> :speech_balloon: _Talk to us:_ tell the devs what you want on Twitter  
+> :speech_balloon: _Talk to us:_ tell the devs what you want on Twitter or sign up to the forums  
 > :mega: _Preach it:_ help promote MyPaint, talk about it, and share your artwork!
 
 Please contact the developers if you find a bug in MyPaint, or you need to know something.
 
 * We are on Twitter at [@MyPaintApp][ourtwitter], and many of us watch mentions of the word “mypaint”. Ask us questions, and we'll try to help out!
+* **Chat about MyPaint on the [new discussion forums][ourforums], and share your work!**
 * MyPaint has an IRC channel: [#mypaint on FreeNode][ourirc].
-* We are hoping to reopen the forums soon: watch [mypaint/mypaint.github.io#2](https://github.com/mypaint/mypaint.github.io/issues/2) for details.
 * Please report bugs in the issue tracker: [[Reporting Bugs]].
 * New contributors should join the [mypaint-discuss mailing list][ourlist].
 
@@ -19,6 +19,7 @@ We want to grow our community and give people space to show off their work and r
 [ourtwitter]: https://twitter.com/MyPaintApp
 [ourirc]: irc://freenode/mypaint
 [ourlist]: https://mail.gna.org/listinfo/mypaint-discuss
+[ourforums]: http://community.mypaint.org/
 [commtwitter]: https://twitter.com/search?q=%23MyPaint
 [commtumblr]: http://made-with-mypaint.tumblr.com/
 [commdeviantart]: http://mypaint.deviantart.com/
