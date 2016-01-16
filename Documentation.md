@@ -1,6 +1,6 @@
 ### Latest updates
 
-* **[[MyPaint v1.2.x User Manual|v1.2 User Manual]]** - documentation for the upcoming stable release.
+* **[[MyPaint v1.2.x User Manual|v1.2 User Manual]]** - documentation for the latest stable release.
 * [[Frequently Asked Questions|FAQ]] - your question may already have been answered!
 * [[Contributing]] - get involved and help improve MyPaint! How to report bugs, or work on the program.
 
