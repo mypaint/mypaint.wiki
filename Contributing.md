@@ -7,6 +7,7 @@ You can help by:
 * [[Reporting bugs you find|Reporting Bugs]]
 * [[Triaging and reproducing issues other people have reported, and fixing bugs|Fixing Bugs]]
 * [[Programming]]
+* [[Contributing patches]]
 * [[Writing documentation for users|Writing Documentation]]
 * [[Packaging and distributing MyPaint|Packaging]]
 * [[Translating MyPaint]]
