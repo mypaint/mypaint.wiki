@@ -1,4 +1,4 @@
-https://github.com/mypaint/mypaint/wiki/Brush-Packages
+> :anchor: _Do not rename this page._ It is linked to from within the program.
 
 This page collects extra brush packages for MyPaint. Feel free to add yours.
 
