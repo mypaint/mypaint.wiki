@@ -1,8 +1,6 @@
-This page collects extra brush packages for MyPaint. Feel free to add yours.
+https://github.com/mypaint/mypaint/wiki/Brush-Packages
 
-See also:
- * [[Background Patterns]]
- * [[Scratchpads]]
+This page collects extra brush packages for MyPaint. Feel free to add yours.
 
 ----------------------------
 
