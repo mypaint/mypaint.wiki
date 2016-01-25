@@ -1,6 +1,6 @@
-UPDATE: March 2015: this documentation is *woefully* out of date. It needs to be recreated for the new (v1.1) stable, and for the version in development (v1.2, currently in its 1.1.1-alpha phase).
+UPDATE: January 2016: this documentation is *woefully* out of date. The new manual is evolving over at [[v1.2 User Manual]], come and help it grow! You can start by stealing some of these old texts, but you'll probably want to make new screenshots...
 
-If you're lumbered with an old version of MyPaint, this might still be useful information.
+If you're lumbered with an old version of MyPaint, this might still be useful information, so we should keep the page around.
 
 ***
 
