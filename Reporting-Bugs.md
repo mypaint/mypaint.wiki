@@ -1,18 +1,50 @@
 > :rage: _Something gone wrong?_ Report new bugs in the [Issue Tracker][tracker]  
 > :rabbit: _Go deeper:_ see [[Fixing Bugs]]
 
-### Before Reporting
+### Before reporting
 
-* Search the issue tracker before reporting a new bug. Somebody may already have reported it.
 * Try to make sure the problem you're seeing really is a bug!  
   A mistake installing, corrupt files, and interactions with other software can all seem like bugs in MyPaint.
 * Look in the [[Frequently Asked Questions (FAQ)|FAQ]] list to see if your problem has already been reported.
 
-### Reporting Guidelines
+## How to report an issue
+
+1. **Click on the Issues tab** on the project page.
+
+   > ![issues tab in context](https://cloud.githubusercontent.com/assets/61299/12677480/45a6c104-c691-11e5-9483-10bc6f9f4cf0.png)
+
+2. **Search for your issue**. Somebody may already have reported it!
+
+  > ![Filtering and search bar](https://cloud.githubusercontent.com/assets/61299/12677191/1ae49614-c68f-11e5-8c7b-3f24a2da933f.png)
+
+  Press `Return` to search the tracker. You'll see `is:open` in the search box by default. The `is:open` keyword limits the results to just open issues, so it's a good idea to remove before when searching. Your issue may already have been fixed and closed.
+
+3. **Click the “New Issue” button**, then fill in the form that appears.
+
+4. **Fill in a good title**.
+  If you're not sure how to write a good title, use a pattern like “\<feature\>: \<what-went-wrong-with-it\>”.
+  Avoid titles like “Problem”, or “Can't do \<thing\>”. The title should explain _how_ it went wrong if possible.
+
+5. **Fill in the body of the report in detail**. Detail is good. It's important to mention quite a few things:
+   > ![Filling in the form (animated gif)](https://cloud.githubusercontent.com/assets/61299/12676285/c6cc7782-c688-11e5-8937-0cda2b47a4b6.gif)
+
+  * A brief description of the problem, expanding on what's in the title.
+  * The version of MyPaint you saw the problem in, and details of your operating system.
+  * The full texts of any error messages you saw.
+  * Anything you tried to work around the problem.
+  * Most importantly: full steps telling us how *we* can reproduce the problem!
+
+6. **Click the “Submit New Issue” button**.
+
+  Your report will then be visible to everyone looking at the issue tracker, and hopefully somebody will respond to it soon.
+
+## Reporting guidelines
 
 When reporting a new bug,
 
-* Please limit your issue reports to a single, fixable problem.
+* Stay on topic.
+  * Please limit your issue reports to a single, fixable problem.
+  * Do not piggyback issue reports.
 * When reporting a bug, try to be specific.
 * Give your new report a good title, so it can be found easily in a list.
 * In the title field, explain briefly what component went wrong, and how it went wrong.
