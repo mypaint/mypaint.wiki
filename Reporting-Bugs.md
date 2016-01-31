@@ -1,5 +1,6 @@
 > :rage: _Something gone wrong?_ Report new bugs in the [Issue Tracker][tracker]  
-> :rabbit: _Go deeper:_ see [[Fixing Bugs]]
+> :rabbit: _Go deeper:_ see [[Fixing Bugs]]  
+> :books: This page is part of a series on [[how you can take part in the MyPaint project|Contributing]]  
 
 ### Before reporting
 
@@ -67,6 +68,10 @@ please submit mockups, pictures,
 or other clear explanations of what it is you want.
 And please tell us how the feature would help you.
 
+## How we'll handle your bugs
+
+> :link: See also [[Answering Issues]]
+
 The tracker is not really intended for user support,
 but we can sometimes help investigate your problems there.
 Your problem report may turn into a workaround you can use,
@@ -75,8 +80,10 @@ a more fundamental bug in the program code.
 However don't be discouraged
 if the issue gets closed when there's nothing we can do about it
 in the current phase of development.
+You may find that the [MyPaint Community Forums](http://community.mypaint.org) are a better place to ask in many cases.
 
-Please report bugs against the newest version of MyPaint you can find. MyPaint 1.0.0 is not supported. If you are on Windows, much more up-to-date builds are available:
+Please report bugs against the newest version of MyPaint you can find.
+MyPaint 1.0.0 is not supported. If you are on Windows, much more up-to-date builds are available:
 
 * <https://github.com/mypaint/mypaint/releases>
   (signed releases made by the maintainer)
