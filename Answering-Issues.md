@@ -63,32 +63,20 @@ If it's a straight-up user support request, point the reporter at other sources 
 
 ```
 Hi there - thanks for the feedback!
-This issue tracker is not for direct user support really.
-We try to limit it so that each thread is a single fixable issue
-which can be closed by changing the MyPaint code.
-I won't close this report straight away though because
-sometimes we can help,
-often the feedback is useful anyway,
-and sometimes support requests can turn into
-stuff programmers can actually do something about!
 
-We may not be able to help you straight away here,
-but don't be discouraged if we can't.
-You may find you get more useful feedback
-in the [MyPaint Community Forums][http://community.mypaint.org/],
-from Twitter ([@MyPaintApp][https://twitter.com/MyPaintApp], `#mypaint`),
-on IRC ([#mypaint on freenode](irc://freenode/mypaint)),
-or on the [MyPaint mailing list][https://mail.gna.org/listinfo/mypaint-discuss].
+This issue tracker is not for direct user support really. We try to limit it so that each thread is a single fixable issue which can be closed by changing the MyPaint code.
+I won't close this report straight away though because sometimes we can help, often the feedback is useful anyway, and sometimes support requests can turn into stuff programmers can actually do something about!
+
+We may not be able to help you straight away here, but don't be discouraged if we can't.
+You may find you get more useful feedback from the [MyPaint Community Forums](http://community.mypaint.org/), from Twitter ([@MyPaintApp](https://twitter.com/MyPaintApp), #mypaint), on IRC ([#mypaint on freenode](irc://freenode/mypaint)), or on the [MyPaint mailing list](https://mail.gna.org/listinfo/mypaint-discuss).
 ```
 
 Label the issue as `request-for-help`, and add a suitable triage note:
 
 ```
 **TRIAGE NOTE:** looks like a user support request.
-This is the wrong forum for direct user support,
-reporter has been redirected to better places to ask.
-This issue should be closed after one week if no further information is forthcoming
-that would allow it to be progressed to `bug` or `enhancement` status.
+This is the wrong forum for direct user support, reporter has been redirected to better places to ask.
+This issue should be closed after one week if no further information is forthcoming that would allow it to be progressed to `bug` or `enhancement` status.
 ```
 
 ### Piggybacked issue
