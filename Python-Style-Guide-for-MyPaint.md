@@ -1,8 +1,10 @@
 ## General Python Coding
 
-* Use **Four spaces per indent**; no tabs.
-* [PEP 8](http://www.python.org/dev/peps/pep-0008/) applies, with a few exceptions, documented in [setup.cfg](https://github.com/mypaint/mypaint/blob/master/setup.cfg).
-  - Use [flake8](https://gitlab.com/pycqa/flake8) to check over your changes before sending a PR.
+All contributed program code should be wrapped at 78 columns regardless of language. Python docstrings and commit messages should be wrapped at 72 columns.
+
+We use four spaces per indent level for Python, C, C++, and shell, and two spaces per level for XML code.
+
+* [PEP 8](http://www.python.org/dev/peps/pep-0008/) applies, with a few exceptions, documented in [setup.cfg](https://github.com/mypaint/mypaint/blob/master/setup.cfg). Please use [flake8](https://gitlab.com/pycqa/flake8) to check over your changes before sending a PR.
 * Please try to follow the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html). It's well thought out and thorough, while not being onerous.
 * Constantine Lignos's [Anti-Patterns in Python Programming](http://lignos.org/py_antipatterns/) covers some common coding pitfalls.
 * Make your code pretty and readable! Brandon Rhodes's [A Python Æsthetic](http://rhodesmill.org/brandon/slides/2012-11-pyconca/) is a great place to start.
@@ -11,9 +13,29 @@
 
 ### Docstrings
 
-* Actually write docstrings.
+We seem to be settling on [Sphinx](http://sphinx-doc.org/)'s [autodoc syntax](http://sphinx-doc.org/ext/autodoc.html#module-sphinx.ext.autodoc) for writing docstrings. Where it doesn't contradict, please follow [PEP 257](http://www.python.org/dev/peps/pep-0257/) too.
 
-We seem to be settling on [Sphinx](http://sphinx-doc.org/)'s [autodoc syntax](http://sphinx-doc.org/ext/autodoc.html#module-sphinx.ext.autodoc) for writing docstrings. Where it doesn't contradict, plase follow [PEP 257](http://www.python.org/dev/peps/pep-0257/) too.
+Python code should always have docstrings describing _what_ a public function or class does. We would like to use Sphinx's `autodoc` to generate API documentation one day, but conventions have not yet been settled for it. For now, please document parameters using Sphinx-style [info field lists](http://www.sphinx-doc.org/en/stable/domains.html#info-field-lists), and try not to use too much additional ReStructuredText markup.
+
+```python
+class Example (_ExampleBase):
+    """Demonstrative example class."""
+
+    def add_two(self, n1, n2):
+        """Adds two numbers, or other objects.
+
+        :param object n1: The first object to addify.
+        :param object n2: The second object to addulate.
+        :returns: The summified results of the two arguments.
+
+        Any kind of object can be added provided it's supported
+        by the builtin "+" operator. You might as well use that.
+
+        """
+        return n1 + n2
+```
+
+When it's not obvious what a bit of code is doing, add comments to explain _why_ you are doing something.
 
 ### Avoid visual indentation
 
