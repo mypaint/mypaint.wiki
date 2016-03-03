@@ -13,7 +13,7 @@
 
 * Actually write docstrings.
 
-We seem to be setting on [Sphinx](http://sphinx-doc.org/)'s [autodoc syntax](http://sphinx-doc.org/ext/autodoc.html#module-sphinx.ext.autodoc) for writing docstrings. Where it doesn't contradict, plase follow [PEP 257](http://www.python.org/dev/peps/pep-0257/) too.
+We seem to be settling on [Sphinx](http://sphinx-doc.org/)'s [autodoc syntax](http://sphinx-doc.org/ext/autodoc.html#module-sphinx.ext.autodoc) for writing docstrings. Where it doesn't contradict, plase follow [PEP 257](http://www.python.org/dev/peps/pep-0257/) too.
 
 ### Avoid visual indentation
 
