@@ -1,4 +1,4 @@
-## General Python Coding
+### General Python Coding
 
 All contributed program code should be wrapped at 78 columns regardless of language. Python docstrings and commit messages should be wrapped at 72 columns.
 
@@ -8,8 +8,6 @@ We use four spaces per indent level for Python, C, C++, and shell, and two space
 * Please try to follow the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html). It's well thought out and thorough, while not being onerous.
 * Constantine Lignos's [Anti-Patterns in Python Programming](http://lignos.org/py_antipatterns/) covers some common coding pitfalls.
 * Make your code pretty and readable! Brandon Rhodes's [A Python Æsthetic](http://rhodesmill.org/brandon/slides/2012-11-pyconca/) is a great place to start.
-
-## Specific styles
 
 ### Docstrings
 
@@ -36,6 +34,33 @@ class Example (_ExampleBase):
 ```
 
 When it's not obvious what a bit of code is doing, add comments to explain _why_ you are doing something.
+
+### Automated tests
+
+We like to use `doctest` in Python code. There are a number of standalone test scripts too.
+
+```python
+def tested_func(a, b):
+    """Multiplies two things.
+
+    >>> tested_func(42, 3)
+    126
+    >>> tested_func("A", 4)
+    'AAAA'
+    """
+    # Feel free to write tests before you write any code.
+```
+
+The doctests in `lib/` and `brushlib/` are run by [Travis-CI](https://travis-ci.org/mypaint/mypaint) whenever a new commit is made, because these are the tests which can run ‘headless’ (without a graphical user interface).
+
+You can run the tests from the command line using the third-party `nose` tools.
+
+```sh
+$ sudo apt-get install python-nose
+$ nosetests --with-doctest gui lib brushlib
+```
+
+Modules in `gui/` are difficult to write automated tests for, due to their GTK dependency. Tests which rely on GTK objects may not run on a headless system, so they're omitted from our Travis CI configuration. However, don't let that stop you from writing tests for your GUI code. You can use doctest as above, or write your own test driver for a module's widgets.
 
 ### Avoid visual indentation
 
