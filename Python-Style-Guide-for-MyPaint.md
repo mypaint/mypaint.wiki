@@ -1,8 +1,8 @@
 ## General Python Coding
 
 * Use **Four spaces per indent**; no tabs.
-* [PEP 8](http://www.python.org/dev/peps/pep-0008/) applies generally.
-  - There's a [neat tool](https://github.com/jcrocholl/pep8) you can use to automatically find PEP-8 violations.
+* [PEP 8](http://www.python.org/dev/peps/pep-0008/) applies, with a few exceptions, documented in [setup.cfg](https://github.com/mypaint/mypaint/blob/master/setup.cfg).
+  - Use [flake8](https://gitlab.com/pycqa/flake8) to check over your changes before sending a PR.
 * Please try to follow the [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html). It's well thought out and thorough, while not being onerous.
 * Constantine Lignos's [Anti-Patterns in Python Programming](http://lignos.org/py_antipatterns/) covers some common coding pitfalls.
 * Make your code pretty and readable! Brandon Rhodes's [A Python Æsthetic](http://rhodesmill.org/brandon/slides/2012-11-pyconca/) is a great place to start.
