@@ -33,7 +33,7 @@ We use labels extensively in the tracker:
   * [windows](https://github.com/mypaint/mypaint/labels/windows) - Windows-specific issues.
   * [osx](https://github.com/mypaint/mypaint/labels/osx) - issues specific to Mac OS X ports.
 * State tags:
-  * [request-for-help](https://github.com/mypaint/mypaint/labels/request-for-help) - user support requests. The tracker is not really for these, but they can turn into enhancement requests.
+  * [user-support](https://github.com/mypaint/mypaint/labels/request-for-help) - user support requests. The tracker is not really for these, but they can turn into enhancement requests.
   * [bitesize](https://github.com/mypaint/mypaint/labels/bitesize) - small issues especially suited for new contributors.
   * [needs-info](https://github.com/mypaint/mypaint/labels/needs-info) - incomplete issues, ones we can't reproduce.
   * [works-for-me](https://github.com/mypaint/mypaint/labels/works-for-me) - issues which remain unreproducible despite good information.
