@@ -4,9 +4,10 @@
 
 ### Is MyPaint available for Mac OS X?
 
-MyPaint can be used on Mac OS X! See [[Packaging]].
+Sure! See [[Packaging]].
 
-#### The Mac OS version does not work!
+At the time of writing (29 Mar 2016), there's an established MacPorts build available for the most recent stable release (1.2.0) and a separate one for the development version. There is a binary build available through Homebrew Cask too, but it is outdated and unsupported by us (1.0 is too old, sorry!)
 
-Please check [the forum thread](http://forum.intilinux.com/mypaint-development-and-suggestions/mac-osx-port/msg9214/#msg9214) and/or report your problem there. The MacOSX port is still experimental.
+#### The Mac OS version does not work! :boom:
 
+The MacPorts build is still slightly experimental. [Please report problems with it on the MacPorts issue tracker](https://guide.macports.org/#project.tickets).
