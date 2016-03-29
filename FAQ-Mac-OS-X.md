@@ -10,4 +10,4 @@ At the time of writing (29 Mar 2016), there's an established MacPorts build avai
 
 #### The Mac OS version does not work! :boom:
 
-The MacPorts build is still slightly experimental. [Please report problems with it on the MacPorts issue tracker](https://guide.macports.org/#project.tickets).
+The MacPorts build is still slightly experimental. [Please report problems with it on the MacPorts issue tracker](https://guide.macports.org/#project.tickets). You might be able to get help from other MyPaint users through the [MyPaint Community Forums](http://community.mypaint.org/) too.
