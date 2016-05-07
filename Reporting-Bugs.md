@@ -35,6 +35,8 @@
   * Anything you tried to work around the problem.
   * Most importantly: full steps telling us how *we* can reproduce the problem!
 
+  We use a [template](https://github.com/mypaint/mypaint/blob/master/ISSUE_TEMPLATE.md) now. Hopefully all you will need to do is fill in the headed sections. :smile:
+
 6. **Click the “Submit New Issue” button**.
 
   Your report will then be visible to everyone looking at the issue tracker, and hopefully somebody will respond to it soon.
