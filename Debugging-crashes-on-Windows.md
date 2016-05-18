@@ -143,7 +143,7 @@ And you can only make good backtraces if you have libs which are built with debu
 
 Taking it any further requires a debugging build of the problem module, and nearby modules to it that you saw in the initial _gdb_ backtrace. We're also going to make a more thorough type of backtrace this time.
 
-Handily, there is now a PKGBUILD available for MSYS2 which [downloads GTK from git](https://github.com/Alexpux/MINGW-packages/tree/master/mingw-w64-gtk3-git), and builds it into a temporary installable package. In a computer:**MSYS** terminal, type:
+Handily, there is now a PKGBUILD available for MSYS2 which [downloads GTK from git](https://github.com/Alexpux/MINGW-packages/tree/master/mingw-w64-gtk3-git), and builds it into a temporary installable package. In a :computer:**MSYS** terminal, type:
 
 ```
 $ pacman -S git
