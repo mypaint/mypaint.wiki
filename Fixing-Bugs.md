@@ -1,9 +1,9 @@
 There are several aspects to handing bugs properly.
 
-* [[Triage|Fixing Bugs#Triage]] new and old issues. Close stale bugs.
-* [[Classify issues|Fixing Bugs#Classifying]]
+* [[Triage|Fixing Bugs#triage]] new and old issues. Close stale bugs.
+* [[Classify issues|Fixing Bugs#classifying]]
 * Reproduce the issue on hardware you own.
-* [[Diagnose bugs|Fixing Bugs#Diagnosing]], and fix them if you can.
+* [[Diagnose bugs|Fixing Bugs#diagnosing]], and fix them if you can.
 * If we find it can't be fixed, document a workaround in the issue or update the [[FAQ]]. Then close the issue.
 * If it can be fixed, [[send us a patch or a pull request|Contributing Patches]] containing your fix. The issue should then be closed.
 
