@@ -6,6 +6,7 @@ You can help by:
 * [[Testing new features|Building and Testing]]
 * [[Reporting bugs you find|Reporting Bugs]]
 * [[Triaging and reproducing issues other people have reported, and fixing bugs|Fixing Bugs]]
+* [[Debugging crashes on Windows]]
 * [[Programming]]
 * [[Contributing patches]]
 * [[Writing documentation for users|Writing Documentation]]
