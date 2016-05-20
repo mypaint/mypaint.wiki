@@ -150,7 +150,7 @@ $ pacman -S git
 $ cd /usr/src
 $ git clone https://github.com/Alexpux/MINGW-packages.git
 $ cd MINGW-packages/mingw-w64-gtk3-git
-$ MINGW_INSTALLS=mingw64 make-pkg-mingw -sLf
+$ MINGW_INSTALLS=mingw64 makepkg-mingw -sLf
 ```
 
 This assumes you are targeting your computer:**MINGW64** environment. Note that [makepkg-mingw](https://sourceforge.net/p/msys2/wiki/Contributing%20to%20MSYS2/) still needs to be run from the computer:**MSYS** shell.
