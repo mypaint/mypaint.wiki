@@ -48,9 +48,8 @@ See [DEBUGGING.md](https://github.com/mypaint/mypaint/blob/master/DEBUGGING.md) 
 how to debug MyPaint most effectively
 or run the profiler.
 
-
-
 ## See Also
 
 * [[Reporting Bugs]]
 * [[Contributing Patches]]
+* [[Debugging crashes on Windows]]
