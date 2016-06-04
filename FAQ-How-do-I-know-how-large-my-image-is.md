@@ -7,7 +7,7 @@
 Starting with version 1.1.0, MyPaint features a frame tool which allows
 you to control how big your document is, and this has a "Crop to
 Document" command.
-The image size can be adjusted in pixels, mm, or other units.
+The image size can be adjusted in pixels, mm, or other units, by using the *Tool Options Panel* (see [[UI Toolbar|v1.2 UI Toolbar]]).
 
 The canvas is still infinite, however.
 
