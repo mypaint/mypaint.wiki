@@ -13,7 +13,7 @@ Contributed code must abide by our [[Licensing Policy]].
 
 MyPaint uses [MSYS2](https://msys2.github.io/) for porting onto the Windows platform.
 
-## Discovering PyGI/PyGObject
+### Discovering PyGI/PyGObject
 
 MyPaint uses [GObject-Introspection](https://wiki.gnome.org/Projects/GObjectIntrospection) (“GI”) to access certain third-party libraries. This is a mechanism that allows library code written in a compiled language to be used by scripting languages. It's normally not possible to do this directly. The Python library for using other libs through GI is called [PyGObject](https://wiki.gnome.org/Projects/PyGObject) or PyGI. It's easy to spot Python code which uses it: it will always have imports looking like the following near the top.
 
@@ -48,7 +48,7 @@ The documentation for GTK and GDK is not readily available through GI. You jhave
     Gtk.tree_row_reference_inserted
     Gtk.tree_set_row_drag_data
 
-## Learning GTK+ and GDK
+### Learning GTK+ and GDK
 
 The C interfaces for GTK+ and GDK are well documented:
 
