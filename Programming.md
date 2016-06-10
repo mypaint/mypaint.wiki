@@ -36,7 +36,7 @@ button = Gtk.Button()
 button.set_label("Click me")
 ```
 
-The documentation for GTK and GDK is not readily available through GI. You jhave to consult the C API documentation for the library instead. To make matching up the C function/class names and their Python equivalents, you can use [pygi-grep](https://gist.github.com/achadwick/2647305f34fb31169f29), a tool for searching Python-GObject namespaces.
+The documentation for GTK and GDK is not readily available through GI. You have to consult the C API documentation for the library instead. To make matching up the C function/class names and their Python equivalents, you can use [pygi-grep](https://gist.github.com/achadwick/2647305f34fb31169f29), a tool for searching Python-GObject namespaces.
 
     $ pygi-grep -vi -r 3.0 Gtk tree.*row
     from gi.repository import Gtk
