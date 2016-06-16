@@ -39,7 +39,7 @@ During painting, all tiles touched by the stroke are composited completely, but 
 
 ## Brushes
 
-MyPaint brush functionality is separated in a C library called [[Brushlib]] that can be used in other applications.
+MyPaint brush functionality is separated in a C library called [libmypaint](https://github.com/mypaint/libmypaint) that can be used in other applications.
 
 ## First Order Lowpass Filter
 
