@@ -153,7 +153,7 @@ $ cd MINGW-packages/mingw-w64-gtk3-git
 $ MINGW_INSTALLS=mingw64 makepkg-mingw -sLf
 ```
 
-This assumes you are targeting your computer:**MINGW64** environment. Note that [makepkg-mingw](https://sourceforge.net/p/msys2/wiki/Contributing%20to%20MSYS2/) still needs to be run from the computer:**MSYS** shell.
+This assumes you are targeting your :computer:**MINGW64** environment. Note that [makepkg-mingw](https://sourceforge.net/p/msys2/wiki/Contributing%20to%20MSYS2/) still needs to be run from the computer:**MSYS** shell.
 
 The build takes a long time, over an hour. If all goes well, it will make an installable debug build of GTK in a file ending with `.pkg.tar.xz`. This can be installed with `pacman` in the usual way:
 
@@ -171,10 +171,10 @@ This new `-gtk3-git` package will conflict with your existing `-gtk3` package, s
 
 #### Going back to normal
 
-All of the above changes can be undone quite easily. You can get back to the current MSYS2 package for gtk3 like this, from either an MSYS2 or a MINGW64 shell:
+All of the above changes can be undone quite easily. You can get back to the current MSYS2 package for gtk3 like this, from either an :computer:**MSYS2** or a :computer:**MINGW64** shell:
 
 ```
-$ pacman -S mingw-w64-x86_64-gtk3-git
+$ pacman -S mingw-w64-x86_64-gtk3
 ```
 
 ### Other lines of inquiry
