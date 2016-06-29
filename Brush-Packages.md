@@ -37,7 +37,7 @@ Updated 2011-02-28 to include more of the previous brushes.
 outdated version of David Revoy's Brushkit: newer V5 are bundled in
 Mypaint 1.0 (renamed: 'set\#2')
 
--[mypaint-v6-brushkit](http://www.davidrevoy.com/article142/ressource-mypaint-brushes)
+- [mypaint-v6-brushkit](http://www.davidrevoy.com/article142/ressource-mypaint-brushes)
 - [mypaint-v4-brushkit](http://www.davidrevoy.com/index.php?article55/mypaint-v4-brushkit) ( V4 - blog with extra information and download)
 - [1](http://www.davidrevoy.com/?article33/mypaint-v3-brushkitbr) ( V3 - very outdated )
 - [2](http://david.revoy.free.fr/forums/Mypaint/Mypaint_Deevad-brush-V2.zip) (V2 - very outdated, for 7.1 series )
