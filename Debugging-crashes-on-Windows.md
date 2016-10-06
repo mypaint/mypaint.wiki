@@ -118,7 +118,7 @@ It's worth knowing what the components that cause low-level crashes in MyPaint a
 
 * [GTK+](https://en.wikipedia.org/wiki/GTK%2B) :free::unlock:
   - This is a large group of functions for creating on-screen dialogs and controls.
-  - It's _Free (_libre_) Open-Source Software_, so you can rebuild it with debug information if you need.
+  - It's _Free (Libre) Open-Source Software_, so you can rebuild it with debug information if you need.
   - GTK+ function names all start with `gtk_`, and its library is named `libgtk-3-0.dll`.
 * [GDK](https://en.wikipedia.org/wiki/GDK) :free::unlock:
   - This is part of GTK. Many bugs relating to tablet input on Windows are caused by regressions in the GDK sub-component.
@@ -153,7 +153,7 @@ $ cd MINGW-packages/mingw-w64-gtk3-git
 $ MINGW_INSTALLS=mingw64 makepkg-mingw -sLf
 ```
 
-This assumes you are targeting your :computer:**MINGW64** environment. Note that [makepkg-mingw](https://sourceforge.net/p/msys2/wiki/Contributing%20to%20MSYS2/) still needs to be run from the computer:**MSYS** shell.
+This assumes you are targeting your :computer:**MINGW64** environment. Note that [makepkg-mingw](https://sourceforge.net/p/msys2/wiki/Contributing%20to%20MSYS2/) still needs to be run from the :computer:**MSYS** shell.
 
 The build takes a long time, over an hour. If all goes well, it will make an installable debug build of GTK in a file ending with `.pkg.tar.xz`. This can be installed with `pacman` in the usual way:
 
