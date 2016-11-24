@@ -15,7 +15,7 @@ similar inside mypaint so i made them.
 Extra brushes from [Ramón Miranda](http://ramonmiranda.com/) aka TheShock.
 Updated 2011-09-5
 
-- Download [Concept Design](http://mypaintatelier.googlecode.com/files/Concept%20Design.zip)
+- Download [Concept Design](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/mypaintatelier/Concept%20Design.zip)
 - The post on the blog [(blog with extra information and download)](http://www.ramonmiranda.com/2011/09/mypaint-concept-design-set-es.html)
 
 ## Ramon2
