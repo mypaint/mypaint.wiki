@@ -1,12 +1,13 @@
 ### Existing packaging projects
 
 * MyPaint has a canonical source tarball available for each release we make. You can find them on our github [releases page](https://github.com/mypaint/mypaint/releases).
-* You'll also find Windows installer binaries there, built by [@achadwick](https://github.com/achadwick). This is a relatively new build, but I want to make it as slick as I can so that we can use it as the official Windows release.
-* There is a better-tested Windows binary distribution made by [@tumagonx](https://github.com/tumagonx), downloadable from a post on their blog <http://opensourcepack.blogspot.fr/2013/01/mypaint-and-pygi.html>.
+* You'll also find Windows installer binaries there, built by [@achadwick](https://github.com/achadwick).
 * Ubuntu Linux testing PPA: <https://launchpad.net/~achadwick/+archive/ubuntu/mypaint-testing>, built by [@achadwick](https://github.com/achadwick)
 * MyPaint stable binaries are distributed with many Linux distributions in binary form.
 * Mac OS X Homebrew: <https://github.com/mypaint/mypaint/issues/346>
 * Mac OS X Macports: <https://www.macports.org/ports.php?by=name&substr=mypaint>
+* Windows MSYS2 (stable) <https://github.com/Alexpux/MINGW-packages/tree/master/mingw-w64-mypaint>
+* Windows MSYS2 (git) <https://github.com/Alexpux/MINGW-packages/tree/master/mingw-w64-mypaint-git>
 
 ### New packaging projects
 
