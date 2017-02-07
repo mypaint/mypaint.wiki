@@ -26,6 +26,7 @@ with answers.
 * [[How can I make a cursor icon visible when using a tablet in a Virtual Machine?|FAQ VM cursor visibility]]
 * [[Using the touchring to change radius doesn't work on my Intuos, and the cursor ring size flickers!|FAQ Ignoring glitchy devices]]
 * [[Can I make MyPaint ignore glitchy devices or sub-devices that mess up my painting?|FAQ Ignoring glitchy devices]]
+* [[My icons are missing! MyPaint can't run sensibly without them.|FAQ Missing icons]]
 
 Please help us to help other MyPaint users by
 keeping this list updated with good answers,
