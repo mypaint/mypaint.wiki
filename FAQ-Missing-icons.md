@@ -1,3 +1,7 @@
+*Part of the MyPaint [[FAQ]].*
+
+******
+
 ## MyPaint won't start: "can't run sensibly without its icons"
 
 Symptoms: MyPaint refuses to start, and you get a message like the following in the output.
