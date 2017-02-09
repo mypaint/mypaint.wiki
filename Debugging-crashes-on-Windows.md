@@ -15,13 +15,11 @@ You may see a “[Program] has stopped working” dialog like the one above when
 
 ## What you need
 
-* Permission to install software as Administrator.
-* A little familiarity with using a computer's command line (not much).
+* You'll need to install MSYS2 first. See our [[Installing MSYS2 on Windows]] guide for notes.
+* You'll also need a little familiarity with using a computer's command line (not much).
 * Don't worry, we'll guide you through most of the debugging process :footprints: 
 
 ## Getting started
-
-:abc: You'll need to install MSYS2 first. See our [[Installing MSYS2 on Windows]] guide for notes.
 
 If you're here because MyPaint crashed, you will also need to figure out how to do a standalone build of MyPaint which you can run in-place. See [README_WINDOWS.md](https://github.com/mypaint/mypaint/blob/master/README_WINDOWS.md). You will need to be able to comfortable with rebuilding MyPaint from git.
 
