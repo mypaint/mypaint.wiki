@@ -1,4 +1,11 @@
-Sometimes we'll need to fix problems in the GUI toolkit that MyPaint is built on. This is now a lot easier, thanks to the fine folk who maintain MSYS2.
+> :busts_in_silhouette: This page is part of our series describing [[how you can help MyPaint grow|Contributing]].  
+> :hammer_and_wrench: Technical level: moderate/hard.  
+
+Sometimes we'll need to fix problems in the multi-platform GUI toolkit that MyPaint is built on top of, called GTK. This component isn't maintained by the MyPaint developers, but it's an open-source project just like MyPaint and we like to contribute back upstream where we can simply because we benefit from it.
+
+There are several debugging and testing tasks that need people to make local builds of GTK so they can mess around with them. For example, we commonly have to refer users reporting GTK problems to the upstream developers, and they may ask the reporters to test a patch for them because they don't have the required tablet hardware.
+
+Making these local debug builds is now a lot easier, thanks to the fine folk who maintain [MSYS2](http://www.msys2.org/). If you've got some technical knowledge, you can help us help upstream to get bugs fixed!
 
 ### Step 1: install a basic MSYS2 environment
 
