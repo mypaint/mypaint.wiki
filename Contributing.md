@@ -9,6 +9,7 @@ You can help by:
 * [[Debugging crashes on Windows]]
 * [[Debugging tablet issues on Windows]]
 * [[Building GTK3 from git on Windows]]
+* [[Installing MSYS2 on Windows]]
 * [[Programming]]
 * [[Contributing patches]]
 * [[Writing documentation for users|Writing Documentation]]
