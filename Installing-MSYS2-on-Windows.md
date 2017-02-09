@@ -21,6 +21,12 @@ The MyPaint team do not maintain MSYS2, but we do contribute patches and builds 
   - :computer:**MINGW32** The same, but for 32-bit Windows.
   - :computer:**MSYS** This is the Cygwin-like basis for MSYS2. It has a special support DLL of its own.
 
+## Add a basic development environment
+
+You'll need to install some extras in order to get a reasonable developer environment. We recommend:
+
+    $ pacman --sync --needed --noconfirm base-devel mingw-w64-{i686,x86_64}-toolchain git
+
 ## Further information
 
 * [The MSYS2 project's wiki](https://github.com/msys2/msys2/wiki)
