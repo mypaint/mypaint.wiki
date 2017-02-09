@@ -8,6 +8,7 @@ You can help by:
 * [[Triaging and reproducing issues other people have reported, and fixing bugs|Fixing Bugs]]
 * [[Debugging crashes on Windows]]
 * [[Debugging tablet issues on Windows]]
+* [[Building GTK3 from git on Windows]]
 * [[Programming]]
 * [[Contributing patches]]
 * [[Writing documentation for users|Writing Documentation]]
