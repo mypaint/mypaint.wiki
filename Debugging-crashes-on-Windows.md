@@ -21,7 +21,7 @@ You may see a “[Program] has stopped working” dialog like the one above when
 
 ## Getting started
 
-You will need to install MSYS2. Download it and follow the installation instructions at <https://msys2.github.io/>. Don't forget to update it. You'll need to be comfortable with opening its _three_ command-line shells. We'll refer to them as, for example, :computer:**MSYS**, or :computer:**MINGW64**.
+:abc: You'll need to install MSYS2 first. See our [[Installing MSYS2 on Windows]] guide for notes.
 
 If you're here because MyPaint crashed, you will also need to figure out how to do a standalone build of MyPaint which you can run in-place. See [README_WINDOWS.md](https://github.com/mypaint/mypaint/blob/master/README_WINDOWS.md). You will need to be able to comfortable with rebuilding MyPaint from git.
 
