@@ -1,5 +1,5 @@
-> :open_mouth: _Oh no!_ Another upstream tablet startup crash in Windows?  
-> :boom: Does it go boom when you click on the thing?  
+> :umbrella: MyPaint can often keep running if you get an exception.  
+> :boom: This page is about the other kind of fault.  
 > :mag: _Keywords:_ APPCRASH, segfault, backtrace, debugging, Windows, "python2w.exe has stopped working".
 
 ## Crashes on Windows
@@ -143,27 +143,7 @@ And you can only make good backtraces if you have libs which are built with debu
 
 Taking it any further requires a debugging build of the problem module, and nearby modules to it that you saw in the initial _gdb_ backtrace. We're also going to make a more thorough type of backtrace this time.
 
-Handily, there is now a PKGBUILD available for MSYS2 which [downloads GTK from git](https://github.com/Alexpux/MINGW-packages/tree/master/mingw-w64-gtk3-git), and builds it into a temporary installable package. In a :computer:**MSYS** terminal, type:
-
-```
-$ pacman -S git
-$ cd /usr/src
-$ git clone https://github.com/Alexpux/MINGW-packages.git
-$ cd MINGW-packages/mingw-w64-gtk3-git
-$ MINGW_INSTALLS=mingw64 makepkg-mingw -sLf
-```
-
-This assumes you are targeting your :computer:**MINGW64** environment. Note that [makepkg-mingw](https://sourceforge.net/p/msys2/wiki/Contributing%20to%20MSYS2/) still needs to be run from the :computer:**MSYS** shell.
-
-The build takes a long time, over an hour. If all goes well, it will make an installable debug build of GTK in a file ending with `.pkg.tar.xz`. This can be installed with `pacman` in the usual way:
-
-```
-$ cd /usr/src/MINGW-packages/mingw-w64-gtk3-git
-$ ls *.pkg.tar.xz
-$ pacman -U NAME-OF-PACKAGE.tar.xz
-```
-
-This new `-gtk3-git` package will conflict with your existing `-gtk3` package, so _pacman_ will ask you whether you want to replace it. Say yes, but remember that you are installing a bleeding-edge GTK.
+* See [[Building GTK3 from git on Windows]].
 
 #### TBD: example debugging session
 
