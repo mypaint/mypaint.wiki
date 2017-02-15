@@ -10,9 +10,16 @@ When it works, it works. You may have to trust me on that. When it doesn't work,
 
 We'll try to get you testing so that you can report the problem appropriately. But don't be discouraged if we ask you to report the problem elsewhere if it proves to be not our fault.
 
-### Testing with gtk3-demo
+### Testing with gtk3-demo that ships with MyPaint
 
-Please confirm for us whether your glitch or crash can be reproduced in an updated [MSYS2](https://msys2.github.io/)'s `gtk3-demo` program. If it happens there, then **your bug is not MyPaint** and needs to be reported _upstream_, to the GTK+ developers. These instructions assume you are using a 64-bit Windows PC, windows 7 or later:
+With the [latest version](https://github.com/mypaint/mypaint/releases/tag/v1.2.1), MyPaint comes with a tool called `gtk3-demo`. This tool test whether or not the problem is within MyPaint or within GDK. If the problem with say pressure happens there, then **your bug is not MyPaint** and needs to be reported _upstream_, to the GTK+ developers. 
+
+To open up the `gtk3-demo` simply go to Start > MyPaint > "Test MyPaint-w64's tablet support (GTK3-Demo)"
+ * on w32 the program is named "Test MyPaint-w32's Tablet Support (GTK3-Demo)"
+
+### Testing with latest `gtk3-demo` from MSYS2
+ 
+To test with the latest GDK libraries that MyPaint uses, you will have to use [MSYS2](https://msys2.github.io/)'s `gtk3-demo` program. These instructions assume you are using a 64-bit Windows PC, windows 7 or later: 
 
 1. Install `msys2-x86_64-20161025.exe` or later from <https://msys2.github.io/> in the time-honoured Windows way.
 
