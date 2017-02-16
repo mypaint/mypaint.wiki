@@ -6,6 +6,7 @@ You can help by:
 * [[Testing new features|Building and Testing]]
 * [[Reporting bugs you find|Reporting Bugs]]
 * [[Triaging and reproducing issues other people have reported, and fixing bugs|Fixing Bugs]]
+* [[Answering issues]]
 * [[Debugging crashes on Windows]]
 * [[Debugging tablet issues on Windows]]
 * [[Building GTK3 from git on Windows]]
