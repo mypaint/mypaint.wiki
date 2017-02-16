@@ -23,7 +23,7 @@ To open up the `gtk3-demo`, go to Start > MyPaint > "Test MyPaint-w64's tablet s
 
 ### Testing with latest `gtk3-demo` from MSYS2
  
-Sometimes tablet problem are already fixed on GDK but haven't been pushed to MyPaint itself. To test with the latest GDK libraries that MyPaint uses, you will have to use [MSYS2](https://msys2.github.io/)'s `gtk3-demo` program. These instructions assume you are using a 64-bit Windows PC, windows 7 or later: 
+Sometimes tablet problem are already fixed on GDK but aren't present in any MyPaint bundles. To test against the latest GDK library, you will have to use [MSYS2](https://msys2.github.io/)'s `gtk3-demo` program. These instructions assume you are using a 64-bit Windows PC, windows 7 or later: 
 
 1. Install `msys2-x86_64-20161025.exe` or later from <https://msys2.github.io/> in the time-honoured Windows way.
 
@@ -63,6 +63,25 @@ Sometimes tablet problem are already fixed on GDK but haven't been pushed to MyP
   However the terminal output that gets shown as a result of the `--gdk-debug=input` parameter
   is very relevant for bug reporting as well.
   Please help us by pasting it into your bug report.
+
+## Reporting bugs in GTK or GDK
+
+Bugs in these upstream libraries are handled via the GNOME project's bugzilla:
+
+* [Search](https://bugzilla.gnome.org/query.cgi) for your bug first. Likely keywords are:
+  - “[wintab](https://bugzilla.gnome.org/buglist.cgi?bug_status=__all__&content=wintab&list_id=191697&order=bug_id%20DESC&product=gtk%2B&query_format=specific)”
+  - Your graphics tablet's model name, or it's exact model number.
+* [Report](https://bugzilla.gnome.org/enter_bug.cgi?product=gtk%2B) a bug against the "Backend: Win32" component if you don't see your problem listed. This requires a login.
+* [Example of a really good upstream bug report.](https://bugzilla.gnome.org/show_bug.cgi?id=778328)
+
+The GTK developers will need to know the exact version of libgtk that you're using. If it's a recent MyPaint release, you can find this technical information in the about box, 
+
+## Reporting bugs in MyPaint
+
+* Search our [Github issue tracker](https://github.com/mypaint/mypaint/issues) before reporting. 
+  - Example search: “[wintab](https://github.com/mypaint/mypaint/issues?utf8=%E2%9C%93&q=is%3Aissue%20wintab%20)”.
+* You can report a new bug with the green “New issue” button.
+* See [[Reporting Bugs]] for step-by-step information about making a good bug report.
 
 [gtk]: https://www.gtk.org/
 [gdk]: https://git.gnome.org/browse/gtk+/tree/gdk/
