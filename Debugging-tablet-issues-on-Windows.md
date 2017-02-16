@@ -12,10 +12,14 @@ We'll try to get you testing so that you can report the problem appropriately. B
 
 ### Testing with `gtk3-demo` from MyPaint
 
-With the [latest version](https://github.com/mypaint/mypaint/releases/tag/v1.2.1), MyPaint comes with a tool called `gtk3-demo`. This tool will test whether or not the problem is within MyPaint or within GDK. If the problem with lets say for example no pen pressure happens there, then **your bug is not MyPaint** and needs to be reported _upstream_, to the GTK+ developers. 
+With the [latest version](https://github.com/mypaint/mypaint/releases/tag/v1.2.1), MyPaint comes with a tool called `gtk3-demo`. You can use this tool to help you decide whether the problem is within MyPaint or within GDK.
 
-To open up the `gtk3-demo`, go to Start > MyPaint > "Test MyPaint-w64's tablet support (GTK3-Demo)"
- * on w32 the program is named "Test MyPaint-w32's Tablet Support (GTK3-Demo)"
+For example, if you do not get pen pressure in MyPaint, please test in gtk3-demo as well.
+
+* If that also does not have pen pressure, then your bug is not in MyPaint. It needs to be reported upstream, to the GTK+ developers.
+* If GTK3-Demo shows pressure, but MyPaint doesn't, then this is a MyPaint issue: no need to bug the upstream developers about it.
+
+To open up the `gtk3-demo`, go to Start > MyPaint > "Test MyPaint-w64's tablet support (GTK3-Demo)". It will be called  "Test MyPaint-w32's Tablet Support (GTK3-Demo)" instead, for w32 installs.
 
 ### Testing with latest `gtk3-demo` from MSYS2
  
