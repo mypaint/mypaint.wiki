@@ -10,7 +10,7 @@ These reports can be maddeningly vague,
 but should be dealt with as carefully as reports  When handling these,
 
 * Thank the reporter for reporting the issue.
-* Gently point them at the [reporting guidelines][reporting].
+* Gently point them at the [[bug reporting guidelines|Reporting Bugs]].
 * Be kind.
   Remember the user may not be technically inclined,
   and that this may be the first report they make.
