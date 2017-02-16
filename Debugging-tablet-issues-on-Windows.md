@@ -1,4 +1,6 @@
-> :scream: Tablet glitches are hard to deal with on Windows.  And they're often not even our fault.  
+> :scream: Tablet glitches are harder to deal with on Windows.  Here's how to help get them fixed.  
+> :busts_in_silhouette: This page is part of our series describing [[how you can help MyPaint grow|Contributing]].  
+> :hammer_and_wrench: Technical level: intermediate.  
 
 We get a lot of reported tablet issues on Windows which are a result of us using a separate library called [GDK][gdk] to handle tablet input. The "win32" backend to GDK is not very thoroughly tested for all possible tablets, because Windows is a minority operating system for the parent [GTK+][gtk] project. Tablet support can be particularly hard to get working because the GTK developers don't have access to all tablet models out there.
 
@@ -73,6 +75,7 @@ Bugs in these upstream libraries are handled via the GNOME project's bugzilla:
   - Your graphics tablet's model name, or it's exact model number.
 * [Report](https://bugzilla.gnome.org/enter_bug.cgi?product=gtk%2B) a bug against the "Backend: Win32" component if you don't see your problem listed. This requires a login.
 * [Example of a really good upstream bug report.](https://bugzilla.gnome.org/show_bug.cgi?id=778328)
+* If there's a related MyPaint issue, even a closed one, it's helpful to link to the upstream report in a comment so that other people can find it.
 
 The GTK developers will need to know the exact version of libgtk that you're using. If it's a recent MyPaint release, you can find this technical information in the about box, 
 
