@@ -43,7 +43,7 @@ Triagers and other project members now have access to a number of saved texts in
 
 * **Needs More Info** - looks like a `bug` but there's too little information to allow it to be confirmed or reproduced. Issue should probably be tagged `needs-info` too.
 * **User Support Request** - if it's a straight-up user support request, our initial goal is to point the reporter at better sources of information and close the report fairly quickly. The issue should probably be labelled `user-support` too. Sometimes issues in this state turn out to be `bug`s or `enhancement` requests in disguise though.
-  * There is also a `(triage note)` version, which is a bit stuffier and less friendly, but clearer that the issu tracker is the wrong forum. Don't use it by itself, use the fluffy version too :smile_cat: 
+  * There is also a `(triage note)` version, which is a bit stuffier and less friendly, but clearer that the issue tracker is the wrong forum. Don't use it by itself, use the fluffy version too :smile_cat: 
 * **Piggybacked Issue** - these are multiple sub-issues in one big ball of yarn. Reporters should be strongly discouraged from bundling multiple reports together.
   * Try to disentangle the report into its main areas.
   * Link the reporter to existing issue threads that look relevant.
