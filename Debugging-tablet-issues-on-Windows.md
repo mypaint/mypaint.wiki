@@ -19,7 +19,7 @@ To open up the `gtk3-demo`, go to Start > MyPaint > "Test MyPaint-w64's tablet s
 
 ### Testing with latest `gtk3-demo` from MSYS2
  
-Sometimes tablet problem are already fixed GDK but haven't been pushed to MyPaint itself. To test with the latest GDK libraries that MyPaint uses, you will have to use [MSYS2](https://msys2.github.io/)'s `gtk3-demo` program. These instructions assume you are using a 64-bit Windows PC, windows 7 or later: 
+Sometimes tablet problem are already fixed on GDK but haven't been pushed to MyPaint itself. To test with the latest GDK libraries that MyPaint uses, you will have to use [MSYS2](https://msys2.github.io/)'s `gtk3-demo` program. These instructions assume you are using a 64-bit Windows PC, windows 7 or later: 
 
 1. Install `msys2-x86_64-20161025.exe` or later from <https://msys2.github.io/> in the time-honoured Windows way.
 
