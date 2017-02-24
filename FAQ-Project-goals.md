@@ -8,5 +8,6 @@
 > To be easy for beginners or a professional-quality tool?
 > Please explain your ideals for this program.
 
-A: try [this page](http://mypaint.intilinux.com/?page_id=56).
+A: try [this page](http://web.archive.org/web/20150908043943/http://mypaint.intilinux.com/?page_id=56).
+
 
