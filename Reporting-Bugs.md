@@ -87,14 +87,11 @@ You may find that the [MyPaint Community Forums](http://community.mypaint.org) a
 Please report bugs against the newest version of MyPaint you can find.
 MyPaint 1.0.0 is not supported. If you are on Windows, much more up-to-date builds are available:
 
-* <https://github.com/mypaint/mypaint/releases>
-  (signed releases made by the maintainer)
-* <http://opensourcepack.blogspot.fr/2013/01/mypaint-and-pygi.html>
-  (a more established, independent build, better tested)
+:package: <https://github.com/mypaint/mypaint/releases>
 
 ### See Also
 
 * [[Fixing Bugs]]
-* [[Debugging Tablet Issues]]
+* [[Debugging Tablet Issues on Windows]]
 
 [tracker]: https://github.com/mypaint/mypaint/issues
