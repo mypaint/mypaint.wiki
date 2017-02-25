@@ -58,8 +58,8 @@ When reporting a new bug,
 * In-program bug reports, error messages, and strange program behaviour are all good info to provide.
 * Share what you expect to happen and what _actually_ happens.
 * Paste in the _exact_ version of MyPaint. Either of the following will do:
-  - The long hexadecimal string from `git log` (looks like `e0faa7f07ccdfdc43180c2b33c6a46d6f9e609fa`)
-  - The detailed version number pasted in from **Help → About MyPaint** (looks like `1.2.0-beta.3.111+git.e0faa7f`)
+  - The detailed version number pasted in from **Help → About MyPaint**. This looks like `1.2.1` for normal releases, or something longer like `1.2.0-beta.3.111+git.e0faa7f` for prereleases.
+  - The long hexadecimal string from `git log`, if you're a developer. The one that looks like `e0faa7f07ccdfdc43180c2b33c6a46d6f9e609fa`.
 * Also include your operating system and its version number, and whatever other information seems related to the bug. For example, always include your tablet brand and model name/number when reporting a problem with input handling.
 * A picture is often worth a thousand words - and a screencap can be dragged into a report for us to look at.
 
