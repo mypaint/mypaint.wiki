@@ -102,12 +102,12 @@ Don't be discourage if the issue gets closed when there is nothing we can do abo
 
 ### User Support Threads
 
-As far as standard user support requests and questions about MyPaint go, our Github Issue tracker is not really intended for such use case. For those kind of threads, we strongly encourage you post it on our [Community Fourms](#mypaint-community-forums) first. If the issue you posted turns out to be a user support, don't worry. We can sometimes help investigate your problems there. Your problem report my turn into a workaround you can use which we can share with other users on our Community Forums. Many of these User Support threads have help us uncover a more fundamental bug in the program code or external program code we rely on. [GTK/GDK](https://developer.gnome.org/gtk3/3.0/gtk.html) for example is one such library we use for MyPaint's Graphic User Interface(GUI) and a lot of the Graphic Tablet/Touchscreen's centric features.
+As far as standard user support requests and questions about MyPaint go, our Github Issue tracker is not really intended for such use case. For those kind of threads, we strongly encourage you post it on our [Community Fourms](#mypaint-community-forums) first. If the issue you posted on the Github Tracker turns out to be a user support, don't worry, we can sometimes help investigate your problems there. Your problem report my turn into a workaround you can use which we can share with other MyPaint users on our Community Forums. Many of these User Support threads have help us uncover a more fundamental bug in the program code or external program code we rely on. [GTK](https://developer.gnome.org/gtk3/3.0/gtk.html) for example is one such library we use for MyPaint's Graphic User Interface(GUI) and a lot of the Graphic Tablet/Touchscreen's centric features.
 
 ### MyPaint Community Forums
 > :link: Visit [MyPaint Community Forums][community]
 
-If this is your first time reporting a bug, or if you unsure if it is a bug, or if you have a question about MyPaint which is not on our [[Frequently Asked Questions (FAQ)|FAQ]], we strongly recommend you to post it our our Community Forums [User Support Area][support] first. This will allow us to help you investigate the problem and help you solve it. If the problem turns out to be a bug within MyPaint, we will help you produce a rock solid bug report which our developers and contributors can tackle. If it turns out to be a bug in a library that MyPaint relies on, we will help you report a bug on their bug tracker as well. Once the bug report is filed, we'll link it back on the original user support thread. This will allow other user who may have the same problem be up-to-date on it as well.
+If this is your first time reporting a bug, or if you unsure if it is a bug, or if you have a question about MyPaint which is not on our [[Frequently Asked Questions (FAQ)|FAQ]], we strongly recommend you to post it our our Community Forums [User Support Area][support] first. This will allow us to help you investigate the problem and help you solve it. If the problem turns out to be a bug within MyPaint, we will help you produce a rock solid bug report which our developers and contributors can tackle. If it turns out to be a bug in a library that MyPaint relies on, we will help you report a bug on their bug tracker as well. Once the bug report is filed, we'll link it back on the original user support thread. This will allow other users who may have the same problem be up-to-date on it as well.
 
 If one of our Moderators or Staff on the MyPaint Community Forums changes the title, the content, adds tags or moves your thread to another category, don't worry. We just want to help keep our Community Forums organized and easy for users to navigate. If such a thing were to happen on your thread, we will be sure to notify your thread of the changes and our reasoning behind those changes. The changes made to the content of the post will also be in the edit history which is an orange pencil icon at the top right-hand part of your post.
 
@@ -118,7 +118,7 @@ If one of our Moderators or Staff on the MyPaint Community Forums changes the ti
 
 [tracker]: https://github.com/mypaint/mypaint/issues
 [community]: https://community.mypaint.org
-[support]: https://community.mypaint.org/c/user_support
+[support]: https://community.mypaint.org/c/support
 [build]: https://github.com/mypaint/mypaint/blob/master/README.md#build-and-install
 [chat]: https://community.mypaint.org/chat/support/623
 [feature-request]: https://community.mypaint.org/c/feature-requests
