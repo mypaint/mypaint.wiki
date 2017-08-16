@@ -101,7 +101,7 @@ Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 16 brushes designed specifically for comics and cartoonist workflow.
 
 - [https://www.dropbox.com/s/9sscgx5mo8p7q9m/mypaint-mojo-brushes-v1.zip?dl=0](Download)
-- [https://saegerverse.wordpress.com/mypaint-mojo/](Information and related templates)
+- [https://saegerverse.wordpress.com/mypaint-mojo](Information and related templates)
 
 -------------------
 
