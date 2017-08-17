@@ -96,7 +96,7 @@ Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 
 ## Mojo
 
-![Mojo brushes](https://saegerverse.files.wordpress.com/2017/08/brushes.png)
+![Mojo brushes](https://saegerverse.files.wordpress.com/2017/08/mojo-smaller-logo-thing.jpg)
 
 16 brushes designed specifically for comics and cartoonist workflow.
 
