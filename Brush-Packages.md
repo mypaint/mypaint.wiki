@@ -103,6 +103,11 @@ Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 - [Download](https://www.dropbox.com/s/9sscgx5mo8p7q9m/mypaint-mojo-brushes-v1.zip?dl=0)
 - [Information and related templates](https://saegerverse.wordpress.com/mypaint-mojo)
 
+## Dieterle
+
+Various brushes using some new features.  Needs Alpha build of MyPaint for best results:
+- [Download and preview image](https://drive.google.com/drive/u/0/folders/0B2Rzl_WOUDRiRVp3cVFVV0l2NFE)
+
 -------------------
 
 # Installing a Brush Package
