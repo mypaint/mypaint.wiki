@@ -84,7 +84,7 @@ it here. Or not, because there are so many of them...
 Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 
 - [Public folder with .zip, into.txt, preview as .ora and additional paper textures](http://goo.gl/tMfpZT) (Google Drive)
-- [full size preview](https://2cbf424f18877f38761388a20fc737d4b8b50e2f.googledrive.com/host/0B4221jMaXP_canBRWk03bmNfT0U/dirty-brushes.png)
+- [full size preview](https://drive.google.com/open?id=0B4221jMaXP_cWTJsRWZzYXVtNnM)
 
 ## rudluff
 
