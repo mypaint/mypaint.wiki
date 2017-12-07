@@ -25,8 +25,8 @@ Updated 2011-09-5
 Extra brushes from [Ramón Miranda](http://ramonmiranda.com/) aka TheShock.
 Updated 2011-02-28 to include more of the previous brushes.
 
-- Download [ramon2.zip](http://mypaintatelier.googlecode.com/files/ramon2.zip) to get just the "ramon2" group.
-- Download [ramon\_All\_in\_One.zip](http://mypaintatelier.googlecode.com/files/All_in_one_2011.zip) for a group with all brushes.
+- Download [ramon2.zip](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/mypaintatelier/ramon2.zip) to get just the "ramon2" group.
+- Download [ramon\_All\_in\_One.zip](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/mypaintatelier/All_in_one_2011.zip) for a group with all brushes.
 - [Understanding Brushes](http://ramonmirandavisualart.blogspot.com/2010/05/mypaint-videotutorials-understanding.html) Series of 8 video tutorials to learn how to use the brushsets.
 - How to create, modify, and manage brushes, English PDF [How to Create Brushes in MyPaint](http://ramonmirandavisualart.blogspot.com/2011/04/mypaint-how-to-make-brushes-on-my-paint.html)
 - [mypaintatelier](http://code.google.com/p/mypaintatelier/) This is my personal place where I am uploading things related with MyPaint.
