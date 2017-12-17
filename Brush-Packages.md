@@ -107,7 +107,7 @@ Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 ![Preview Dieterle](https://raw.githubusercontent.com/briend/Brushes/master/Dieterle-Brushes-v1.jpg)
 
 Various brushes using some new features.  Needs Alpha build of MyPaint for best results:
-- [Download](https://github.com/briend/Brushes/blob/master/Dieterle-Brushes-v1.zip)
+- [Download](https://github.com/briend/Brushes/blob/master/Dieterle-Brushes-v2.zip)
 
 -------------------
 
