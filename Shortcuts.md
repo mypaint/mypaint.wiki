@@ -1,3 +1,5 @@
+### Tool shortcuts
+
 |Action|Shortcut|Description|
 |---|---|---|
 |Show Brush menu|<None>||
@@ -11,8 +13,10 @@
 |Show brush settings|CTRL + B||
 |Save current brush as "Brush ***n***"|CTRL + ***n***|where ***n*** in [0..9]|
 |Use (restore) "Brush ***n***"|***n***|where ***n*** in [0..9]|
-|Color shortcuts|
+
+### Color shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show Color menu|<None>||
 |Darker (color)|<None>||
 |Brighter (color)|<None>||
@@ -22,8 +26,10 @@
 |Show color changer popup|V||
 |Show color history|X||
 |Show color ring|V V|(Type V twice)|
-|Layer shortcuts|
+
+### Layer shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show Layer menu|<None>||
 |Insert below|CTRL + <PageDown>||
 |Insert above|CTRL + <PageUp>||
@@ -40,8 +46,10 @@
 |Copy current layer content|CTRL + C||
 |Paste|CTRL + V||
 |Show background settings window|<None>||
-|View shortcuts|
+
+### View shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show View menu|<None>||
 |Full screen|F11||
 |Mirror image|I||
@@ -54,14 +62,18 @@
 |Move let|<Left>|Or move the cursor while holding <Space>|
 |Move right|<Right>|Or move the cursor while holding <Space>|
 |Reset View (zoom, mirror, rotation)|F12||
-|Edit shortcuts|
+
+### Edit shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show Edit menu|<None>||
 |Undo|Z|Or CTRL + Z|
 |Redo|Y|Or CTRL + Y|
 |Show Settings dialog|<None>||
-|File shortcuts|
+
+### File shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show File menu|<None>||
 |Save as|CTRL + SHIFT + S||
 |Save|CTRL + S||
@@ -73,15 +85,19 @@
 |Open last|F3||
 |Previous scrap|F5||
 |Next scrap|F6||
-|Help shortcuts|
+
+### Help shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show Help menu|<None>||
 |Show help|CTRL + H||
 |Show contextual help|CTRL + H|Override??|
 |Open documentation|<None>||
 |Show About dialog|<None>||
-|Debug shortcuts|
+
+### Debug shortcuts
 |Action|Shortcut|Description|
+|---|---|---|
 |Show Debug menu|<None>||
 |Disable double buffering|<None>||
 |Visualize rendering|<None>||
