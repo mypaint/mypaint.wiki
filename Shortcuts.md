@@ -1,4 +1,4 @@
-### Tool shortcuts
+### Brush shortcuts
 
 |Action|Shortcut|Description|
 |---|---|---|
