@@ -3,7 +3,7 @@
 This page is a list of Frequently Asked Questions about MyPaint,
 with answers.
 
-* [[Do I *need* a graphics tablet to use MyPaint?|FAQ Do I need a graphics tablet]]
+* [[Do I need a graphics tablet to use MyPaint?|FAQ Do I need a graphics tablet]]
 * [[How do I know how large my image is?|FAQ How do I know how large my image is]]
 * [[Why no selections/resizing/other fancy feature?|FAQ Why so few fancy features]]
 * [[Can I get OpenRaster image previews in my file browser?|FAQ OpenRaster image previews]]
