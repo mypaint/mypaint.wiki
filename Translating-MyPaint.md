@@ -10,7 +10,7 @@ Translating the text that gets displayed on the screen is now much easier than b
 * Our wiki documentation needs translating too: see [[Writing Documentation]] for details of how you can help.
 
 In the run-up to a release, translations are frozen to give translators a chance to work on a consistent base text.
-The translation README details the complete workflow in detail: [po/README.md](po/README.md).
+The translation README details the complete workflow in detail: [po/README.md](https://github.com/mypaint/mypaint/blob/master/po/README.md).
 
 We use GNU gettext for i18n, and the language used in the source code is US English.
 
