@@ -7,7 +7,6 @@ Please contact the developers if you find a bug in MyPaint, or you need to know 
 * **Chat about MyPaint on the [new discussion forums][ourforums], and share your work!**
 * MyPaint has an IRC channel: [#mypaint on FreeNode][ourirc].
 * Please report bugs in the issue tracker: [[Reporting Bugs]].
-* New contributors should join the [mypaint-discuss mailing list][ourlist].
 
 We want to grow our community and give people space to show off their work and rave about MyPaint. These aren't official channels. If you know of or run an artistic group with a focus on MyPaint, please help people find it by listing it below:
 
