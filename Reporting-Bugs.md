@@ -87,7 +87,7 @@ When reporting a new bug or starting a User Support Thread,
 * Also include your operating system and its version number, and whatever other information seems related to the bug. For example, always include your tablet brand and model name/number when reporting a problem with input handling.
 * A picture is often worth a thousand words - and a screencap can be dragged into a report for us to look at.
 
-Here's an example of a [helpful bug report](https://gna.org/bugs/?func=detailitem&item_id=17613) from our old tracker.
+Here's an example of a [helpful bug report](https://web.archive.org/web/20150311214529/https://gna.org/bugs/?func=detailitem&item_id=17613#comment0) from our old tracker.
 
 If you are requesting a new feature, please submit mockups, pictures, or other clear explanations of what it is you want. And please tell us how the feature would help you. If you want community input on the feature you want, post it on our Community Forums under the [Feature Request Category][feature-request]. 
 
