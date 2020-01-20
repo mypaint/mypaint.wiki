@@ -11,12 +11,12 @@ or its equivalent on your platform.
 
 ### Basic workflow
 
-See the program’s [main README](https://github.com/mypaint/mypaint/blob/master/README.md)
-for hints about how you should do things on different platforms.
-The [Linux-specific README](https://github.com/mypaint/mypaint/blob/master/README_LINUX.md) is the most involved set of instructions, and covers this basic workflow properly. But here's the outline:
+See the [BUILDING.md](https://github.com/mypaint/mypaint/blob/master/BUILDING.md) file
+for general instructions, and also hints about how you should do things on different platforms.
 
 1. **Install** the dependencies you need onto your computer.
    MyPaint relies on a lot of other programs and bits of code to work.
+   This includes [_libmypaint_](https://github.com/mypaint/libmypaint), which you most likely also have to build from source.
 2. **Clone** the MyPaint source repository into your own development copy.
    You’ll be keeping this clone up to date regularly to catch the newest changes.
    Your local builds of MyPaint happen in this folder.
