@@ -60,6 +60,22 @@ Thus ends the Translator Crash Course
 
 ---
 
+# Crediting your work
+
+There is a special source string `translator-credits` that is used to credit the translators of a particular language in the About MyPaint dialog. This string should not be translated literally, but instead simply contain a list of names, optionally with email addresses and years (or year ranges) indicating when they contributed to the translations. If you have contributed to the _translation_ of a language, either in MyPaint or libmypaint, you may add yourself to this list (it is not required, but encouraged).
+
+Each name should be on its own line, and each line should have one of the following structures:
+
+* _name_
+* _name_ <_email_>
+* _name_ <_email_>, _year-of-contribution_
+* _name_ <_email_>, _year-of-first-contribution_-_year-of-most-recent-contribution_
+
+Email can be omitted for the last two examples as well.
+
+> :information_source:  
+> The message string should only contain a list of names. There should be no leading "Translators:" or such,
+> the about dialog takes care of that for you.
 
 [tr]: https://hosted.weblate.org/engage/mypaint/
 [trissues]: https://github.com/mypaint/mypaint/issues?q=is%3Aopen+is%3Aissue+label%3Atranslation
