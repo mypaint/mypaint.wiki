@@ -51,9 +51,8 @@ This is Luovatone's brushset V2 with 124 brushes.
 It was made for the Nokia N900, but works also with other hardware.
 (Packaged for 0.9 by maxy.)
 
-- Download [tone\_v2.zip](http://download.gna.org/mypaint/brushpacks/tone_v2.zip)
+- Download [tone\_v2.zip](https://github.com/mypaint/mypaint-brushes/releases/download/pre_json_brushes/tone_v2.zip)
 - [Demo Video](http://www.youtube.com/watch?v=66RBfrBgL2E) (Strawberries)
-- More information in [this forum thread](http://forum.intilinux.com/mypaint-general-discussion/tone%27s-brush-set-v2-124-brushes-and-settings-conf-file-for-nokia-n900)
 
 ## Kaerhon
 
@@ -75,7 +74,7 @@ The "08" pack contains 281 old brushes that were removed or updated in
 the 0.9.0 release of MyPaint. If you are missing a brush, you will find
 it here. Or not, because there are so many of them...
 
-- Download [brushes-08.zip](http://download.gna.org/mypaint/brushpacks/brushes-08.zip)
+- Download [brushes-08.zip](https://github.com/mypaint/mypaint-brushes/releases/download/pre_json_brushes/brushes08.zip)
 
 ## Dirty
 
