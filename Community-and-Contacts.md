@@ -17,7 +17,7 @@ We want to grow our community and give people space to show off their work and r
 
 [ourtwitter]: https://twitter.com/MyPaintApp
 [ourforums]: http://community.mypaint.org/
-[ourdiscord]: https://discord.gg/vbB434p
+[ourdiscord]: https://discord.gg/TzCbFSCdwf
 [ourirc]: irc://freenode/mypaint
 [commtwitter]: https://twitter.com/search?q=%23MyPaint
 [commdeviantart]: http://mypaint.deviantart.com/
