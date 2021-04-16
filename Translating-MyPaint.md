@@ -1,11 +1,11 @@
-> :globe_with_meridians: _Get translating:_ [log in to WebLate, and start translating MyPaint][tr].  
+> :globe_with_meridians: _Get translating:_ [log in to Weblate, and start translating MyPaint][tr].  
 > :rabbit: _Go deeper:_ check out the [list of issues labelled “translation”][trissues].
 
 MyPaint supports 30 languages at the time of writing. This excludes different spellings of English. Not every language is complete, but you can help us improve.
 
 Translating the text that gets displayed on the screen is now much easier than before. Anyone who uses MyPaint regularly and has good language skills can help:
 
-* Work on translations in [MyPaint's project pages on WebLate][tr].
+* Work on translations in [MyPaint's project pages on Weblate][tr].
 * Read a brief tutorial describing how MyPaint gets translated: <http://mypaint.org/blog/2015/11/21/final-translation-push-for-1-2-0/>
 * Our wiki documentation needs translating too: see [[Writing Documentation]] for details of how you can help.
 
