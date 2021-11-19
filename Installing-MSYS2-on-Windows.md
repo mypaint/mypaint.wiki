@@ -12,7 +12,7 @@ The MyPaint team do not maintain MSYS2, but we do contribute patches and builds 
 
 ## Installing MSYS2
 
-* Follow the installation instructions at <http://msys2.org/>. This puts the development environment at `c:\msys32` or `c:\msys64` depending on which one you chose.
+* Follow the installation instructions at [http://msys2.org/](https://linkify.me/fTamOWN). This puts the development environment at `c:\msys32` or `c:\msys64` depending on which one you chose.
 
 * Don't forget to update this installation from time to time. The instructions above explain how to do that.
 
