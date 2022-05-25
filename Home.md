@@ -1,5 +1,5 @@
 > :house:_Wiki home:_ This page is the entry point to MyPaint's wiki.  
-> :octocat:_Editing:_ Anyone with a [Github](https://github.com/) account can edit the pages here. 
+> :octocat:_Editing:_ Anyone with a [GitHub](https://github.com/) account can edit the pages here. 
 
 ## MyPaint wiki home
 
