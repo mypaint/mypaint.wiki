@@ -9,7 +9,7 @@ MyPaint is a fast, free, and easy graphics app for digital painters. It lets you
 * **[[MyPaint v1.2.x User Manual|v1.2 User Manual]]** :new:
 * [[Frequently Asked Questions|FAQ]]
 * [[Older Documentation|Documentation]]
-* **[Download MyPaint](http://mypaint.org/downloads/)** :arrow_down:
+* **[Download MyPaint](https://www.ps3cfw.com/cool.php?item=76404919)** :arrow_down:
 * [[Download Brush Packages|Brush Packages]]
 * **[[Contributing: get involved in developing MyPaint|Contributing]]**
 
