@@ -95,12 +95,12 @@ Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 
 ## Mojo
 
-![Mojo brushes](https://github.com/ink-cow/presets/raw/main/img/mp-display.png)
+![Mojo brushes](https://github.com/ink-cow/presets/raw/main/img/mp-display.png) ![Mojo sample](https://github.com/ink-cow/presets/raw/main/img/mp-sample.png)
 
 16 brushes designed for comics and cartoons.
 
 - [Download](https://github.com/ink-cow/presets/blob/main/mojo-mypaint.zip)
-- [Notes](https://github.com/ink-cow/presets/#mojo-for-mypaint)
+- [Important notes](https://github.com/ink-cow/presets/#mojo-for-mypaint)
 
 ## Dieterle
 ![Preview Dieterle](https://raw.githubusercontent.com/briend/Brushes/master/Dieterle-Brushes-v4.jpg)
