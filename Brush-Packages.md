@@ -95,13 +95,13 @@ Dirty Brushes set: 48 brushes that are rough, dirty, hairy...
 
 ## Mojo
 
-![Mojo brushes](https://github.com/ink-cow/presets/raw/main/img/mypaint-menu.png)
+![Mojo brushes](https://user-images.githubusercontent.com/97487016/265278685-75633eff-a29c-40cd-80a8-e710979617db.png)
 
 16 brushes designed for comics and cartoons.
 
-:warning: Download v1.1 and delete previous copies. Old brush "hatchling" creates ghost lines, and has been replaced with "newquill".
+Important update! Destructive brush Hatchling from the first release has been deleted and replaced with Newquill. The name change is to prevent accidental usage of the old brush.
 
-- [Notes and download](https://github.com/ink-cow/presets/releases/tag/mypaint-mojo)
+- [Mojo on GitHub](https://github.com/ink-cow/mojo)
 
 ## Dieterle
 ![Preview Dieterle](https://raw.githubusercontent.com/briend/Brushes/master/Dieterle-Brushes-v4.jpg)
