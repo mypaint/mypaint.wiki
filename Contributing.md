@@ -18,6 +18,7 @@ You can help by:
 * [[Translating MyPaint]]
 * [[Contributing artwork for use in the program or in the project|Contributing Artwork]]
 * [[Helping to grow awesome communities for MyPaint users|Community and Contacts]]
+* [[Complete feature list|Features]]
 
 MyPaint is a volunteer-run project which welcomes contributions from everybody.
 We want our project to be diverse, friendly, respectful, and helpful.
