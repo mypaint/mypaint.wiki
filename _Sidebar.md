@@ -3,5 +3,4 @@
 ❔ [[FAQ]]  
 🖌 [[Brush Packages]]  
 :octocat: [[Contributing]]  
-🔍 [[Search the Wiki|https://github.com/mypaint/mypaint/search?type=Wikis]]    
-🔍 [[Device support table]]
+🔍 [[Search the Wiki|https://github.com/mypaint/mypaint/search?type=Wikis]]
